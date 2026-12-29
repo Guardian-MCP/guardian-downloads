@@ -44,6 +44,18 @@ The folder also holds uninstall-guardian.command for cleanup on a Mac. The Windo
 
 Open Settings, then Capabilities, choose Upload skill, and pick the guardian-deliver folder from the extracted .zip. One upload covers your whole account. This path applies Guardian's writing rules without the desktop plugin's checker, so it is lighter than a desktop install.
 
+## Add the settings paragraph (claude.ai and Cowork)
+
+1. Download `GUARDIAN_PASTE_INTO_CLAUDE.txt` from the release page.
+2. Copy the whole file.
+3. In Claude, open Settings, then Your Claude, paste it, and save.
+
+## Remove Guardian
+
+- Plugin: open Settings, then Extensions, and remove Guardian.
+- .zip install: run uninstall-guardian.command on a Mac.
+- Windows installer: run the .exe again with `--uninstall`.
+
 ## Verify a download
 
 Each release publishes SHA256SUMS.txt. Compare your file's checksum with the matching line.
