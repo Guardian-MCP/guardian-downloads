@@ -4,6 +4,10 @@ Guardian reshapes what your AI writes before you rely on it. It clears the patte
 
 ## Which file do I download?
 
+**Mac or Windows: download the .plugin file. Ignore the "Source code" links.** Two files end in .zip; the Node.js one is `guardian-standalone-v2.8.31.zip`, not the Windows one.
+
+**Setting up claude.ai or Cowork:** download `GUARDIAN_PASTE_INTO_CLAUDE.txt` from the release page, copy all of it, and paste it into Claude under Settings, Your Claude.
+
 Every download lives on the [current release page](https://github.com/Guardian-MCP/guardian-downloads/releases/latest).
 
 - Claude Desktop on Mac or Windows: the .plugin file. Open Claude Desktop, go to Settings, then Extensions, and drag it in. Click Agree on the license when it appears.
@@ -49,6 +53,7 @@ See [DATA_AND_PRIVACY.md](DATA_AND_PRIVACY.md) for the technical disclosure.
 - [Troubleshooting PDF v2.8.31](docs/releases/v2.8.31/Guardian_Troubleshooting_v2.8.31.pdf)
 <!-- guardian-release-pdfs:end -->
 
+- [Changelog](CHANGELOG.md)
 - [Installation](INSTALL.md)
 - [Security policy](SECURITY.md)
 - [Support](SUPPORT.md)
