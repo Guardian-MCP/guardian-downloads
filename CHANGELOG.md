@@ -4,6 +4,7 @@
 
 - Adds GUARDIAN_PASTE_INTO_CLAUDE.txt to the release page. It keeps every rule of the packaged paragraph and adds the account-wide workflow above them.
 - Corrects the install guide: the .zip path runs an installer script, and removal steps are listed.
+- The paste file uses the released 2.8.31 rules.
 - The plugin and installers are unchanged.
 
 ## 2.8.31
